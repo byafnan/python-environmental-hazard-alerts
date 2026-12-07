@@ -1,8 +1,8 @@
 # Environmental hazard alerts
 
-[![tests](https://github.com/afnanamirruddin/python-environmental-hazard-alerts/actions/workflows/tests.yml/badge.svg)](https://github.com/afnanamirruddin/python-environmental-hazard-alerts/actions/workflows/tests.yml)
-[![Open tsunami_alert.ipynb in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/afnanamirruddin/python-environmental-hazard-alerts/blob/main/tsunami_alert.ipynb)
-[![Open air_quality_recorder.ipynb in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/afnanamirruddin/python-environmental-hazard-alerts/blob/main/air_quality_recorder.ipynb)
+[![tests](https://github.com/byafnan/python-environmental-hazard-alerts/actions/workflows/tests.yml/badge.svg)](https://github.com/byafnan/python-environmental-hazard-alerts/actions/workflows/tests.yml)
+[![Open tsunami_alert.ipynb in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/byafnan/python-environmental-hazard-alerts/blob/main/tsunami_alert.ipynb)
+[![Open air_quality_recorder.ipynb in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/byafnan/python-environmental-hazard-alerts/blob/main/air_quality_recorder.ipynb)
 
 Two decision programs for an environmental agency, each written in Python from a flowchart: a tsunami alert that picks a response from wave height and region, and an air quality recorder that collects a month of daily API readings and labels each one.
 
